@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6f9; /* Fond gris clair pour la page */
+  color: #333333;
+}
+
+/* Modification de la boîte globale du CV */
+.container {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+
+
+.bg-dark {
+  background-color: #2c3e50 !important; /* Un bleu-sombre / gris classique */
+}
+
+/* Titres dans la colonne de gauche */
+.sidebar h5 {
+  letter-spacing: 1px;
+  border-bottom: 2px solid #34495e;
+  padding-bottom: 5px;
+}
+
+/* Textes secondaires dans la colonne gauche */
+.text-muted {
+  color: #bdc3c7 !important;
+}
+
+/* ===================================================
+   COLONNE DROITE (CONTENU BLANC)
+   =================================================== */
+
+/* Titres principaux (Profil, Expériences, Formations) */
+h4.text-primary {
+  color: #2980b9 !important; /* Bleu primaire plus standard */
+  border-bottom: 2px solid #2980b9 !important;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* En-tête du CV */
+.display-5 {
+  color: #2c3e50;
+}
+
+/* Sous-titres des entreprises et diplômes */
+.h6 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Dates à gauche des blocs d'expérience */
+.text-muted.fw-bold {
+  color: #7f8c8d !important;
+}
+
+
+
+/* Ajustement des barres de progression Bootstrap */
+.progress {
+  background-color: #e9ecef;
+  border-radius: 4px;
+}
+
+.progress-bar {
+  background-color: #2980b9 !important; /* Rappel du bleu principal */
+}
+
+/* Badges pour les centres d'intérêt */
+.badge.bg-secondary {
+  background-color: #7f8c8d !important;
+  padding: 8px 12px;
+  font-weight: 400;
+}
+
+/* Style de la fausse photo (Initiales) */
+.bg-secondary.rounded-circle {
+  background-color: #34495e !important;
+  border: 3px solid #ffffff;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
